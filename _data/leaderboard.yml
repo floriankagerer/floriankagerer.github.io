@@ -100,3 +100,31 @@
   plans_label: "Video"
   images:
     - /assets/leaderboard_visualization/herrler/2026-08-04_herrler_L2Pack_o3dbp-00100408.png
+
+- algorithm: online-3dbp-policy
+  algorithm_note: "Currently no implementation available."
+  url: 
+  task: O3DBP
+  score: 0.563673556976847
+  submitter: D. Gupta
+  date: 2026-11-08
+  packing_plan: /assets/packing_plans/gupta/2026_11_08-gupta_online_3dbp_policy.json
+  plans_url: "https://youtu.be/P0MTuKEaSPQ"
+  plans_label: "Video"
+  images:
+    - /assets/leaderboard_visualization/gupta/2026_11_08-gupta_online_3dbp_policy-00100408.png
+
+- algorithm: reactive-grasp-offline-3dbp
+  algorithm_note: "Currently no implementation available."
+  url: 
+  task: Offline 3DBP
+  score: 0.963834035426551
+  submitter: D. Gupta
+  date: 2026-11-10
+  packing_plan: /assets/packing_plans/gupta/2026_11_10-gupta_reactive-grasp-offline-3dbp.json
+  plans_url: "https://youtu.be/UVOlSQukw38"
+  plans_label: "Video"
+  images:
+    - /assets/leaderboard_visualization/gupta/2026_11_10-gupta_reactive-grasp-offline-3dbp-00100408.png
+
+
