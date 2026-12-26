@@ -210,11 +210,13 @@
 
 /* wide content: podium side by side (rank 1 in the middle), rows on one line */
 @container (min-width: 44rem) {
-  .lb-podium { flex-direction: row; align-items: flex-end; justify-content: center; gap: 1rem; margin-top: 1.5rem; }
+  .lb-podium { flex-direction: row; align-items: stretch; justify-content: center; gap: 1rem; margin-top: 1.5rem; }
   .lb-entry--podium { flex: 1 1 0; max-width: 18rem; }
   .lb-podium > .lb-entry:nth-child(1) { order: 2; padding-top: 2rem; padding-bottom: 1.5rem; }
-  .lb-podium > .lb-entry:nth-child(2) { order: 1; }
-  .lb-podium > .lb-entry:nth-child(3) { order: 3; }
+  /* stepped podium: the cards share the bottom edge and rank 1 stretches to the full height,
+     so it stays the tallest even when the text in another card wraps onto more lines */
+  .lb-podium > .lb-entry:nth-child(2) { order: 1; margin-top: 1.5rem; }
+  .lb-podium > .lb-entry:nth-child(3) { order: 3; margin-top: 2.5rem; }
 
   .lb-entry--row {
     grid-template-columns: 2.5rem minmax(0, 1.5fr) minmax(7.5rem, 1fr) auto auto;
